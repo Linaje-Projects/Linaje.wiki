@@ -1,3 +1,3 @@
 Welcome to the Linaje wiki!
 
-![UIConfig Dialog](images/UIConfig.png)
+![UIConfig Dialog](./images/UIConfig.png)
