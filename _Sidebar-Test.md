@@ -1,3 +1,3 @@
 #SideBar Test
 
-[Test Page](/Test-Page-1.md)
+[Test Page](https://github.com/Linaje-Projects/Linaje/wiki/Test-Page-1)
